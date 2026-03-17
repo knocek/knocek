@@ -2,16 +2,16 @@
 
 ### 💻 Currently working on
 
- - [Temple-Of-Gains](https://github.com/kmarciniec67/Temple-Of-Gains) - web app for tracking workouts, body measurements and progress analytics
  - Working towards the **IBM Full Stack Software Developer Certificate** on Coursea
+ - Python in Statistic Data Analysis (Udemy Course, AGH course)
+ - Numerical Methods implementations, Computer Graphic, Databases (AGH courses)
 
 
 ---
 ### 🧑‍💻 Currently learning
 
-- **Data Structures and Algorithms** (C++)
-- Create full web application with React
-- Python with PyQt
+- Create full web applications
+- Python
 - Basic of AI/Machine Learning for real-world applications
 
 ---
